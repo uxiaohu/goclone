@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AINFT Foundation Clone</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain"></div>
+    <header class="topbar">
+      <div class="logo">
+        <span class="logo-mark"></span>
+        <span class="logo-text">AINFT</span>
+      </div>
+      <nav class="nav">
+        <a href="#marketplace">AINFT Marketplace</a>
+        <a href="#burn">AINFT Burn</a>
+        <a href="#nft">NFT</a>
+        <a href="#governance">Platform Governance</a>
+        <a href="#whitepaper">Whitepaper</a>
+      </nav>
+      <div class="top-actions">
+        <button class="lang">EN</button>
+        <button class="menu">MENU</button>
+      </div>
+    </header>
+
+    <aside class="side-indicator">
+      <span class="line"></span>
+      <span class="scroll-text">SCROLL</span>
+    </aside>
+
+    <main class="sections">
+      <section class="section hero" id="marketplace" data-title="Hero">
+        <div class="hero-content">
+          <p class="eyebrow">AINFT Foundation</p>
+          <h1>Justin Sun Bought<br />The Banana<br />for $6.2 million</h1>
+          <p class="subtext">Comedian, Created by Maurizio Cattelan</p>
+          <button class="primary">BUY NFT</button>
+        </div>
+        <div class="hero-visual">
+          <div class="cube"></div>
+          <div class="floating-squares">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="shadow"></div>
+        </div>
+        <div class="video-slot">
+          <p>VIDEO PLACEHOLDER</p>
+          <span>在这里替换为背景视频</span>
+        </div>
+      </section>
+
+      <section class="section background" id="burn" data-title="Background">
+        <div class="content-grid">
+          <div>
+            <h2>BACKGROUND</h2>
+            <p class="body-copy">
+              AINFT 以去中心化艺术基金会为核心，结合区块链与文化传播，为全球
+              创作者提供可持续的价值归属。
+            </p>
+          </div>
+          <div class="stats">
+            <div>
+              <p class="stat-label">PROJECTION</p>
+              <p class="stat-value">1%</p>
+              <p class="stat-copy">全球艺术品以 NFT 形式发行的比例仍处于起步阶段。</p>
+            </div>
+            <div>
+              <p class="stat-label">GROWTH</p>
+              <p class="stat-value">36%</p>
+              <p class="stat-copy">数字艺术市场保持高速增长，机构正加速进入。</p>
+            </div>
+            <div>
+              <p class="stat-label">POTENTIAL</p>
+              <p class="stat-value faded">50%</p>
+              <p class="stat-copy faded">艺术资产上链渗透率未来五年将持续提升。</p>
+            </div>
+          </div>
+        </div>
+        <div class="background-cube"></div>
+      </section>
+
+      <section class="section mission" id="nft" data-title="Mission">
+        <div class="mission-text">
+          <h2>MISSION</h2>
+          <p class="body-copy">
+            以 NFT 为载体连接艺术家、收藏家与机构，让每一件作品在链上拥有
+            可验证、可传承的价值。AINFT 旨在打造全球艺术基金会的数字中心。
+          </p>
+        </div>
+        <div class="mission-collage">
+          <div class="card large"></div>
+          <div class="card portrait"></div>
+          <div class="card square"></div>
+          <div class="card pop"></div>
+          <div class="card miniature"></div>
+        </div>
+      </section>
+
+      <section class="section artworks" id="governance" data-title="Artworks">
+        <div class="section-header">
+          <h2>ARTWORKS</h2>
+          <div class="controls">
+            <button class="control" data-direction="prev">&#8592;</button>
+            <span class="counter"><span id="activeSlide">1</span> / 5</span>
+            <button class="control" data-direction="next">&#8594;</button>
+          </div>
+        </div>
+        <div class="art-grid">
+          <article class="art-card is-active">
+            <div class="art-thumb banana"></div>
+            <h3>COMEDIAN</h3>
+            <p class="artist">Maurizio Cattelan</p>
+            <p class="price">$6.2 million</p>
+            <button class="secondary">LEARN MORE</button>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb femme"></div>
+            <h3>FEMME NUE COUCHÉE</h3>
+            <p class="artist">Pablo Ruiz Picasso</p>
+            <p class="price">$2.8 million</p>
+            <button class="secondary">LEARN MORE</button>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb ocean"></div>
+            <h3>OCEAN FRONT</h3>
+            <p class="artist">BEEPLE</p>
+            <p class="price">$6 million</p>
+            <button class="secondary">LEARN MORE</button>
+          </article>
+          <article class="art-card">
+            <div class="art-thumb warhol"></div>
+            <h3>THREE SELF-PORTRAITS</h3>
+            <p class="artist">Andy Warhol</p>
+            <p class="price">$2 million</p>
+            <button class="secondary">LEARN MORE</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section footer" id="whitepaper" data-title="Footer">
+        <div class="footer-content">
+          <h2>FOUNDATION</h2>
+          <p class="body-copy">
+            The AINFT Foundation is a digital art treasury bridging museums, collectors,
+            and artists through on-chain governance. 立即加入，探索艺术资产的新秩序。
+          </p>
+          <button class="primary">VIEW WHITEPAPER</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
